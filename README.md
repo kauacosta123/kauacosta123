@@ -3,7 +3,7 @@
 Estagiário em Desenvolvimento na **Maví Click**  
 Cursando ADS no SENAC (3º semestre)  
 
-### 🔭 Atualmente trabalhando em
+### Atualmente trabalhando em
 - Front-end e design system para o site da Maví Click
 - Testes e verificações nas aplicações da Maví
 ---
