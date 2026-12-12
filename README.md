@@ -1,9 +1,12 @@
-# 👋 Olá, eu sou Kauã Carreiro
+## 👋 Olá, eu sou o Kauã
 
-**Buscando estágio em Desenvolvimento de Software**, com interesse em atuar tanto em **Front-end quanto em Back-end**. Cursando Análise e Desenvolvimento de Sistemas, com conhecimentos em **JavaScript, TypeScript e Java**, além de base em **desenvolvimento web, bancos de dados e design de interfaces**. Busco aplicar meus conhecimentos em projetos práticos, desenvolver novas habilidades e evoluir profissionalmente em uma equipe de tecnologia.
+Estagiário em Desenvolvimento na **Maví Click**  
+Cursando ADS no SENAC (3º semestre)  
 
- 
-
+### 🔭 Atualmente trabalhando em
+- Front-end e design system para o site da Maví Click
+- Testes e verificação nas aplicações da Maví
+- 
 ---
 
 ## Tecnologias e ferramentas
